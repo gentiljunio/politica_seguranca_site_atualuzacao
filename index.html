@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Segurança da Informação da TechProz Inc.">
+  <title>TechProz | Segurança da Informação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">T</span> TechProz<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#politica">Política</a>
+      <a href="#controles">Proteção</a>
+      <a href="#incidentes">Incidentes</a>
+      <a href="#responsabilidades">Responsabilidades</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">POLÍTICA CORPORATIVA DE SEGURANÇA</span>
+        <h1>Protegendo informações. <span>Fortalecendo o futuro.</span></h1>
+        <p>Diretrizes de segurança da informação para proteger clientes, colaboradores, projetos e ativos digitais da TechProz Inc.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#politica">Conheça a política</a>
+          <a class="btn secondary" href="#controles">Ver medidas de proteção</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de escudo digital">
+        <div class="orb"></div><div class="shield">✓</div>
+        <span class="float-tag tag-one">DADOS PROTEGIDOS</span>
+        <span class="float-tag tag-two">ACESSO SEGURO</span>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Pilares da segurança">
+      <div><strong>01</strong><span>Confidencialidade</span></div>
+      <div><strong>02</strong><span>Integridade</span></div>
+      <div><strong>03</strong><span>Disponibilidade</span></div>
+    </section>
+
+    <section class="section" id="politica">
+      <div class="section-heading">
+        <span class="eyebrow">01 / DIRETRIZES</span>
+        <h2>O que é a nossa política?</h2>
+        <p>A Política de Segurança da Informação (PSI) estabelece regras para o uso, armazenamento, compartilhamento e proteção das informações da empresa.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><div class="icon">🎯</div><h3>Objetivo</h3><p>Reduzir riscos de ataques cibernéticos, vazamentos, perdas e alterações não autorizadas de informações.</p></article>
+        <article class="info-card"><div class="icon">🏢</div><h3>A quem se aplica</h3><p>Todos os colaboradores, gestores, prestadores de serviço, fornecedores e terceiros com acesso aos recursos da TechProz.</p></article>
+        <article class="info-card"><div class="icon">📁</div><h3>O que protegemos</h3><p>Dados de clientes, credenciais, documentos internos, códigos-fonte, projetos, bancos de dados e infraestrutura tecnológica.</p></article>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="controles">
+      <div class="section-heading">
+        <span class="eyebrow">02 / CONTROLES DE SEGURANÇA</span>
+        <h2>Camadas de proteção</h2>
+        <p>A segurança depende da combinação de tecnologia, processos e comportamento responsável das pessoas.</p>
+      </div>
+      <div class="control-grid">
+        <article class="control-card"><span>01</span><h3>Senhas seguras e MFA</h3><p>Utilizar senhas longas, exclusivas e armazenadas em gerenciador confiável. A autenticação multifator será obrigatória para sistemas corporativos, VPN e contas administrativas.</p></article>
+        <article class="control-card"><span>02</span><h3>Controle de acesso</h3><p>Aplicar o princípio do menor privilégio: cada usuário terá somente as permissões necessárias à sua função. Contas serão individuais e revisadas periodicamente.</p></article>
+        <article class="control-card"><span>03</span><h3>Criptografia</h3><p>Proteger dados sensíveis em trânsito e armazenados, utilizando protocolos e algoritmos atuais. Chaves criptográficas devem ter acesso restrito.</p></article>
+        <article class="control-card"><span>04</span><h3>Backups e recuperação</h3><p>Realizar cópias diárias dos dados críticos, manter cópia isolada ou imutável e testar restaurações periodicamente. Acesso aos backups será restrito.</p></article>
+        <article class="control-card"><span>05</span><h3>Firewall e monitoramento</h3><p>Manter firewall, proteção de endpoints, filtros de e-mail e registros de eventos. Alertas de atividades anormais devem ser analisados pela equipe responsável.</p></article>
+        <article class="control-card"><span>06</span><h3>Atualizações e vulnerabilidades</h3><p>Manter sistemas, aplicativos e dispositivos atualizados. Vulnerabilidades críticas devem ser priorizadas e corrigidas com rapidez, após avaliação técnica.</p></article>
+        <article class="control-card"><span>07</span><h3>Treinamento e phishing</h3><p>Promover treinamentos na admissão e, no mínimo, semestralmente. Ensinar a reconhecer links suspeitos, anexos maliciosos e tentativas de engenharia social.</p></article>
+        <article class="control-card"><span>08</span><h3>Dispositivos corporativos</h3><p>Utilizar bloqueio de tela, criptografia de disco, antivírus/EDR e atualizações automáticas. Perda ou roubo deve ser comunicado imediatamente.</p></article>
+        <article class="control-card"><span>09</span><h3>Dispositivos pessoais (BYOD)</h3><p>Uso somente com autorização. Exigir senha ou biometria, sistema atualizado, proteção antimalware e separação entre dados pessoais e corporativos. A empresa poderá revogar o acesso.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="incidentes">
+      <div class="section-heading">
+        <span class="eyebrow">03 / RESPOSTA A INCIDENTES</span>
+        <h2>Como agir diante de uma ameaça?</h2>
+        <p>Qualquer suspeita de invasão, vazamento, malware, perda de equipamento ou acesso indevido deve ser comunicada imediatamente à equipe de Segurança da Informação.</p>
+      </div>
+      <div class="steps">
+        <article><b>1</b><div><h3>Identificar e comunicar</h3><p>Registrar o que aconteceu, quando foi percebido e quais sistemas podem estar envolvidos. Não apagar evidências.</p></div></article>
+        <article><b>2</b><div><h3>Conter a ameaça</h3><p>A equipe técnica deve isolar dispositivos ou contas comprometidas, bloquear acessos suspeitos e preservar registros.</p></div></article>
+        <article><b>3</b><div><h3>Investigar e corrigir</h3><p>Identificar a causa, avaliar o impacto, remover a ameaça, corrigir vulnerabilidades e redefinir credenciais afetadas.</p></div></article>
+        <article><b>4</b><div><h3>Recuperar e aprender</h3><p>Restaurar sistemas a partir de backups confiáveis, validar seu funcionamento e documentar melhorias para evitar recorrência.</p></div></article>
+      </div>
+      <div class="alert"><strong>Importante:</strong> incidentes envolvendo dados pessoais devem ser avaliados conforme a LGPD e os procedimentos de comunicação aplicáveis, incluindo contato com a ANPD e titulares quando exigido.</div>
+    </section>
+
+    <section class="section soft-section" id="responsabilidades">
+      <div class="section-heading">
+        <span class="eyebrow">04 / GOVERNANÇA</span>
+        <h2>Responsabilidade de todos</h2>
+      </div>
+      <div class="responsibility-grid">
+        <div><h3>Colaboradores</h3><p>Seguir as regras, proteger credenciais, participar dos treinamentos e comunicar incidentes.</p></div>
+        <div><h3>Equipe de TI e Segurança</h3><p>Administrar controles, monitorar ambientes, aplicar atualizações, testar backups e responder a incidentes.</p></div>
+        <div><h3>Gestores</h3><p>Aprovar acessos conforme a função, apoiar treinamentos e garantir que a política seja cumprida.</p></div>
+        <div><h3>Terceiros</h3><p>Utilizar os acessos concedidos apenas para a finalidade contratada e cumprir os requisitos de segurança.</p></div>
+      </div>
+      <div class="review-note"><span>↻</span><p><strong>Revisão da política:</strong> pelo menos uma vez por ano e sempre que houver mudanças relevantes na tecnologia, nos riscos ou nas operações da empresa.</p></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <span class="eyebrow">05 / JUSTIFICATIVA</span>
+        <h2>Por que essas medidas?</h2>
+        <p>O ataque sofrido pela TechProz demonstra que uma única barreira não é suficiente. A defesa em profundidade reduz a chance de invasão e limita os danos caso uma camada falhe.</p>
+      </div>
+      <div class="justification">
+        <p><strong>Prevenção:</strong> senhas fortes, MFA, atualizações, criptografia e treinamento dificultam o acesso inicial e a exploração de falhas.</p>
+        <p><strong>Detecção:</strong> logs, monitoramento e alertas permitem identificar comportamentos suspeitos com maior rapidez.</p>
+        <p><strong>Continuidade:</strong> backups testados e um plano de resposta ajudam a reduzir interrupções e recuperar as operações.</p>
+        <p><strong>Conformidade e confiança:</strong> controles adequados apoiam a proteção de dados pessoais e a conformidade com a LGPD, fortalecendo a confiança dos clientes.</p>
+      </div>
+    </section>
+
+    <section class="sources">
+      <div class="section-heading">
+        <span class="eyebrow">REFERÊNCIAS</span>
+        <h2>Fontes de consulta</h2>
+      </div>
+      <ul>
+        <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">NIST – Cybersecurity Framework 2.0</a></li>
+        <li><a href="https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte" target="_blank" rel="noopener">ANPD – Guia Orientativo sobre Segurança da Informação</a></li>
+        <li><a href="https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/legislacao/lei-geral-de-protecao-de-dados-pessoais-lgpd" target="_blank" rel="noopener">Brasil – Lei Geral de Proteção de Dados (LGPD)</a></li>
+        <li><a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener">CISA – Secure Our World</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">T</span> TechProz<span class="brand-dot">.</span></a>
+    <p>Segurança da Informação • Trabalho acadêmico</p>
+    <p class="team"><strong>Integrantes:</strong> Gentil Junior • Jonata Costa Teixeira</p>
+    <small>© <span id="year"></span> TechProz Inc. | Todos os direitos reservados.</small>
+  </footer>
+  <button id="backToTop" class="back-top" aria-label="Voltar ao topo">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
